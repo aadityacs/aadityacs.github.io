@@ -5,14 +5,18 @@ permalink: /
 subtitle: Postdoctoral Scientist, Northwestern University
 
 profile:
-  align: right
   image: prof_pic.jpg
-  image_circular: false
-  more_info: >
-    <p>Mechanical Engineering</p>
-    <p>Northwestern University</p>
-    <p>2145 Sheridan Rd</p>
-    <p>Evanston, IL 60208</p>
+  image_circular: true
+
+interests:
+  - Topology optimization
+  - ML for design
+  - Differentiable simulation
+  - Additive manufacturing
+  - Graded and multi-material design
+  - Soft robotics
+  - Multiphysics design
+  - Inverse problems
 
 selected_papers: true
 social: true
